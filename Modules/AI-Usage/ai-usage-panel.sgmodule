@@ -1,5 +1,0 @@
-#!name=[waychane] AI Usage Panel
-#!category=waychane
-#!desc=A unified Surge panel for monitoring usage, quotas, and reset times across Codex, Gemini, Claude, Grok, and more.
-[Script]
-ai-usage = type=generic,script-path=https://raw.githubusercontent.com/waychane/Surge-Files/main/Modules/AI-Usage/ai-usage-panel.js,script-update-interval=86400,argument=endpoint=%endpoint%
