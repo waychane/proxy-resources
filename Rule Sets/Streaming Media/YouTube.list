@@ -1,3 +1,8 @@
+# NAME: YouTube
+# UPDATED: 2026-12-30
+# DESCRIPTION: YouTube and YouTube Music domains, processes and network ranges.
+# TOTAL: 190
+
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,googlevideo.com

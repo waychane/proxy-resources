@@ -1,10 +1,8 @@
 # NAME: Comix
 # AUTHOR: waychane
-# UPDATED: 2026-05-11 12:03:52 CST
-# DESCRIPTION: Surge rule set for US comic / digital-comics services. Domain-focused to avoid over-broad CDN / Amazon routing.
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 24
-# TOTAL: 26
+# UPDATED: 2026-12-30
+# DESCRIPTION: US digital comics and reading platforms. Amazon matches are limited to specific hosts.
+# TOTAL: 25
 
 # Comixology / Kindle Comics.
 DOMAIN-SUFFIX,comixology.com

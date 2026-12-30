@@ -1,3 +1,8 @@
+# NAME: GitHub
+# UPDATED: 2026-12-30
+# DESCRIPTION: GitHub, related developer services and npm. The github keyword also matches other domains.
+# TOTAL: 31
+
 DOMAIN-SUFFIX,atom.io
 DOMAIN-SUFFIX,dependabot.com
 DOMAIN-SUFFIX,ghcr.io

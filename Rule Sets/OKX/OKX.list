@@ -1,3 +1,8 @@
+# NAME: OKX
+# UPDATED: 2026-12-30
+# DESCRIPTION: OKX and related exchange domains.
+# TOTAL: 3
+
 DOMAIN-SUFFIX,okex.com
 DOMAIN-SUFFIX,oklink.com
 DOMAIN-SUFFIX,okx.com
