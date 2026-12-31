@@ -1,7 +1,7 @@
 # NAME: HBO
 # UPDATED: 2026-12-31
 # DESCRIPTION: HBO streaming rules for Surge.
-# TOTAL: 66
+# TOTAL: 67
 
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net
@@ -66,6 +66,7 @@ DOMAIN-SUFFIX,hbogoasia.my
 DOMAIN-SUFFIX,hbonordic.com
 DOMAIN-SUFFIX,hboportugal.com
 DOMAIN-SUFFIX,hbospain.com
+DOMAIN,eus-prod-cc-hbomax-webapp.azurewebsites.net
 USER-AGENT,HBO%20NOW*
 USER-AGENT,HBOMAX*
 PROCESS-NAME,com.hbo.hbonow

@@ -1,7 +1,7 @@
 # NAME: Disney Classical
-# UPDATED: 2026-12-30
+# UPDATED: 2026-12-31
 # DESCRIPTION: Disney rules for Clash, Mihomo and Stash.
-# TOTAL: 174
+# TOTAL: 179
 
 DOMAIN-SUFFIX,20thcenturystudios.com.au
 DOMAIN-SUFFIX,20thcenturystudios.com.br
@@ -175,5 +175,10 @@ DOMAIN-SUFFIX,thisispolaris.com
 DOMAIN-SUFFIX,watchdisneyfe.com
 DOMAIN-SUFFIX,watchespn.com
 DOMAIN-SUFFIX,disneyaccount.com
+DOMAIN,content-api-prod.eu-west-1.bamgrid.net
+DOMAIN,content-api-prod.us-east-1.bamgrid.net
+DOMAIN,content-api-prod.us-west-2.bamgrid.net
+DOMAIN,spaceball.global.twdcgrid.net
+DOMAIN,d3rvycxfmxcjh.cloudfront.net
 PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
 PROCESS-NAME,com.disney.disneyplus

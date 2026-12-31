@@ -1,7 +1,7 @@
 # NAME: Disney
-# UPDATED: 2026-12-30
+# UPDATED: 2026-12-31
 # DESCRIPTION: Disney streaming rules for Surge.
-# TOTAL: 175
+# TOTAL: 180
 
 DOMAIN-SUFFIX,20thcenturystudios.com.au
 DOMAIN-SUFFIX,20thcenturystudios.com.br
@@ -175,6 +175,11 @@ DOMAIN-SUFFIX,thisispolaris.com
 DOMAIN-SUFFIX,watchdisneyfe.com
 DOMAIN-SUFFIX,watchespn.com
 DOMAIN-SUFFIX,disneyaccount.com
+DOMAIN,content-api-prod.eu-west-1.bamgrid.net
+DOMAIN,content-api-prod.us-east-1.bamgrid.net
+DOMAIN,content-api-prod.us-west-2.bamgrid.net
+DOMAIN,spaceball.global.twdcgrid.net
+DOMAIN,d3rvycxfmxcjh.cloudfront.net
 USER-AGENT,Disney+*
 PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
 PROCESS-NAME,com.disney.disneyplus

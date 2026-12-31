@@ -1,7 +1,7 @@
 # NAME: PayPal
 # UPDATED: 2026-12-31
 # DESCRIPTION: PayPal, Braintree, Venmo and related domains. Includes broad keyword and legacy domains.
-# TOTAL: 85
+# TOTAL: 83
 
 DOMAIN-SUFFIX,anfutong.cn
 DOMAIN-SUFFIX,anfutong.com
@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,billmelater.com
 DOMAIN-SUFFIX,billmelater.info
 DOMAIN-SUFFIX,billmelater.net
 DOMAIN-SUFFIX,bml.info
+DOMAIN-SUFFIX,braintree-api.com
 DOMAIN-SUFFIX,braintreegateway.com
 DOMAIN-SUFFIX,braintreegateway.tv
 DOMAIN-SUFFIX,braintreepayments.com
@@ -49,9 +50,6 @@ DOMAIN-SUFFIX,paylike.com
 DOMAIN-SUFFIX,paypa1.com
 DOMAIN-SUFFIX,paypa1.org
 DOMAIN-SUFFIX,paypaal.com
-DOMAIN-SUFFIX,paypal.com
-DOMAIN-SUFFIX,paypal.me
-DOMAIN-SUFFIX,paypalobjects.com
 DOMAIN-SUFFIX,payppal.com
 DOMAIN-SUFFIX,payypal.com
 DOMAIN-SUFFIX,pdncommunity.com

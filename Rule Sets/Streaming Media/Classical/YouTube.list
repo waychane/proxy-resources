@@ -1,7 +1,7 @@
 # NAME: YouTube Classical
 # UPDATED: 2026-12-31
 # DESCRIPTION: YouTube rules for Clash, Mihomo and Stash.
-# TOTAL: 40
+# TOTAL: 15
 
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
@@ -9,34 +9,9 @@ DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,gvt2.com
 DOMAIN-SUFFIX,video.google.com
-DOMAIN-SUFFIX,wide-youtube.l.google.com
-DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
-DOMAIN-SUFFIX,youtube-nocookie.com
-DOMAIN-SUFFIX,youtube-ui.l.google.com
-DOMAIN-SUFFIX,youtube.cat
-DOMAIN-SUFFIX,youtube.com
-DOMAIN-SUFFIX,youtube.googleapis.com
-DOMAIN-SUFFIX,youtube.soy
-DOMAIN-SUFFIX,youtubeeducation.com
-DOMAIN-SUFFIX,youtubeembeddedplayer.googleapis.com
-DOMAIN-SUFFIX,youtubefanfest.com
-DOMAIN-SUFFIX,youtubegaming.com
-DOMAIN-SUFFIX,youtubego.co.id
-DOMAIN-SUFFIX,youtubego.co.in
-DOMAIN-SUFFIX,youtubego.com
-DOMAIN-SUFFIX,youtubego.com.br
-DOMAIN-SUFFIX,youtubego.id
-DOMAIN-SUFFIX,youtubego.in
-DOMAIN-SUFFIX,youtubei.googleapis.com
-DOMAIN-SUFFIX,youtubekids.com
-DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
-DOMAIN-SUFFIX,youtube-3rd-party.com
-DOMAIN-SUFFIX,youtubebrandcast.com
-DOMAIN-SUFFIX,youtubemusic.com
-DOMAIN-SUFFIX,youtubetv.com
 DOMAIN-KEYWORD,youtube
 DOMAIN,jnn-pa.googleapis.com
 DOMAIN,yt3.googleusercontent.com

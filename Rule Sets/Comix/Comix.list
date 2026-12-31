@@ -1,8 +1,8 @@
 # NAME: Comix
 # AUTHOR: waychane
-# UPDATED: 2026-12-30
+# UPDATED: 2026-12-31
 # DESCRIPTION: US digital comics and reading platforms. Amazon matches are limited to specific hosts.
-# TOTAL: 25
+# TOTAL: 32
 
 # Comixology / Kindle Comics.
 DOMAIN-SUFFIX,comixology.com
@@ -16,6 +16,8 @@ DOMAIN-SUFFIX,marvel.com
 DOMAIN-SUFFIX,dcuniverseinfinite.com
 DOMAIN-SUFFIX,dc.com
 DOMAIN-SUFFIX,dccomics.com
+DOMAIN,imgix-media.wbdndc.net
+DOMAIN,support.dcuniverse.com
 
 # Dark Horse Digital.
 DOMAIN-SUFFIX,darkhorse.com
@@ -35,6 +37,8 @@ DOMAIN-SUFFIX,archiecomics.com
 
 # Digital comic stores / libraries / platforms.
 DOMAIN-SUFFIX,globalcomix.com
+DOMAIN,globalcomix-frontend.nyc3.cdn.digitaloceanspaces.com
+DOMAIN,globalcomix-comics-assets-files-thumbnails.nyc3.cdn.digitaloceanspaces.com
 DOMAIN-SUFFIX,drivethrucomics.com
 DOMAIN-SUFFIX,hoopladigital.com
 DOMAIN-SUFFIX,overdrive.com
@@ -43,4 +47,7 @@ DOMAIN-SUFFIX,humblebundle.com
 
 # Web comics / vertical comics commonly used in the US.
 DOMAIN-SUFFIX,webtoons.com
+DOMAIN,account.webtoon.com
+DOMAIN,webtoon-phinf.pstatic.net
+DOMAIN,webtoons-static.pstatic.net
 DOMAIN-SUFFIX,tapas.io
