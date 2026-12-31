@@ -1,9 +1,0 @@
-# NAME: UHD
-# UPDATED: 2026-12-30
-# DESCRIPTION: UHD playback hosts. Exact host matches only.
-# TOTAL: 4
-
-DOMAIN,v1.uhdnow.com
-DOMAIN,v1.uhdgo.com
-DOMAIN,v1-vod1.uhdnow.com
-DOMAIN,v1-vod2.uhdnow.com
