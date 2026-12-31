@@ -1,7 +1,7 @@
 # NAME: YouTube
 # UPDATED: 2026-12-30
-# DESCRIPTION: YouTube and YouTube Music domains, processes and network ranges.
-# TOTAL: 190
+# DESCRIPTION: YouTube streaming rules for Surge.
+# TOTAL: 204
 
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
@@ -12,7 +12,6 @@ DOMAIN-SUFFIX,video.google.com
 DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
-DOMAIN-SUFFIX,youtube
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae
@@ -182,6 +181,21 @@ DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,youtube-3rd-party.com
+DOMAIN-SUFFIX,youtube.co.it
+DOMAIN-SUFFIX,youtube.co.me
+DOMAIN-SUFFIX,youtube.co.ni
+DOMAIN-SUFFIX,youtube.co.nl
+DOMAIN-SUFFIX,youtube.co.rs
+DOMAIN-SUFFIX,youtube.com.cy
+DOMAIN-SUFFIX,youtube.com.kh
+DOMAIN-SUFFIX,youtube.ec
+DOMAIN-SUFFIX,youtube.hn
+DOMAIN-SUFFIX,youtube.id
+DOMAIN-SUFFIX,youtube.li
+DOMAIN-SUFFIX,youtubebrandcast.com
+DOMAIN-SUFFIX,youtubemusic.com
+DOMAIN-SUFFIX,youtubetv.com
 DOMAIN-KEYWORD,youtube
 IP-CIDR,172.110.32.0/21,no-resolve
 IP-CIDR,216.73.80.0/20,no-resolve

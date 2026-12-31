@@ -26,4 +26,3 @@ The example assumes a policy or policy group named `Proxy`. Select a policy appr
 - Keep policy names in the consuming profile. Preserve rule order and review broad keyword or shared CDN matches before changing them.
 - Rule headers record the list purpose, last maintenance date and rule count. Comments are ignored by Surge.
 - Publish a new path before changing existing references. Keep old paths until consumers have migrated.
-

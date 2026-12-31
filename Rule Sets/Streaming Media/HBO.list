@@ -1,7 +1,7 @@
 # NAME: HBO
 # UPDATED: 2026-12-30
-# DESCRIPTION: HBO, Max and related regional services. Includes some shared service endpoints.
-# TOTAL: 50
+# DESCRIPTION: HBO streaming rules for Surge.
+# TOTAL: 53
 
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net
@@ -50,6 +50,9 @@ DOMAIN-SUFFIX,nowe.hk
 DOMAIN-SUFFIX,players.brightcove.net
 DOMAIN-SUFFIX,warnermediacdn.com
 DOMAIN-SUFFIX,youboranqs01.com
+DOMAIN-SUFFIX,discomax.com
+DOMAIN-SUFFIX,hbo-europe.com
+DOMAIN-SUFFIX,hbomax.eu
 USER-AGENT,HBO%20NOW*
 USER-AGENT,HBOMAX*
 PROCESS-NAME,com.hbo.hbonow
