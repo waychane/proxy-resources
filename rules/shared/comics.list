@@ -1,0 +1,53 @@
+# NAME: Comix
+# AUTHOR: waychane
+# UPDATED: 2026-12-31
+# DESCRIPTION: US digital comics and reading platforms. Amazon matches are limited to specific hosts.
+# TOTAL: 32
+
+# Comixology / Kindle Comics.
+DOMAIN-SUFFIX,comixology.com
+DOMAIN,read.amazon.com
+DOMAIN,kindle.amazon.com
+
+# Marvel Unlimited / Marvel digital comics
+DOMAIN-SUFFIX,marvel.com
+
+# DC Universe Infinite / DC Comics.
+DOMAIN-SUFFIX,dcuniverseinfinite.com
+DOMAIN-SUFFIX,dc.com
+DOMAIN-SUFFIX,dccomics.com
+DOMAIN,imgix-media.wbdndc.net
+DOMAIN,support.dcuniverse.com
+
+# Dark Horse Digital.
+DOMAIN-SUFFIX,darkhorse.com
+DOMAIN-SUFFIX,darkhorsecomics.com
+
+# Image Comics / Skybound
+DOMAIN-SUFFIX,imagecomics.com
+DOMAIN-SUFFIX,skybound.com
+
+# IDW / BOOM! / Dynamite / Valiant / Oni / Archie.
+DOMAIN-SUFFIX,idwpublishing.com
+DOMAIN-SUFFIX,boom-studios.com
+DOMAIN-SUFFIX,dynamite.com
+DOMAIN-SUFFIX,valiantentertainment.com
+DOMAIN-SUFFIX,onipress.com
+DOMAIN-SUFFIX,archiecomics.com
+
+# Digital comic stores / libraries / platforms.
+DOMAIN-SUFFIX,globalcomix.com
+DOMAIN,globalcomix-frontend.nyc3.cdn.digitaloceanspaces.com
+DOMAIN,globalcomix-comics-assets-files-thumbnails.nyc3.cdn.digitaloceanspaces.com
+DOMAIN-SUFFIX,drivethrucomics.com
+DOMAIN-SUFFIX,hoopladigital.com
+DOMAIN-SUFFIX,overdrive.com
+DOMAIN-SUFFIX,libbyapp.com
+DOMAIN-SUFFIX,humblebundle.com
+
+# Web comics / vertical comics commonly used in the US.
+DOMAIN-SUFFIX,webtoons.com
+DOMAIN,account.webtoon.com
+DOMAIN,webtoon-phinf.pstatic.net
+DOMAIN,webtoons-static.pstatic.net
+DOMAIN-SUFFIX,tapas.io

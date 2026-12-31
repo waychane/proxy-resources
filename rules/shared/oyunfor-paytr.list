@@ -1,0 +1,9 @@
+# NAME: Oyunfor-PayTR
+# UPDATED: 2026-12-30
+# DESCRIPTION: Oyunfor, PayTR and the specific bank authentication hosts used with them.
+# TOTAL: 4
+
+DOMAIN-SUFFIX,oyunfor.com
+DOMAIN-SUFFIX,paytr.com
+DOMAIN,ispos3d.isbank.com.tr
+DOMAIN,emvtds.bkm.com.tr

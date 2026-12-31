@@ -1,28 +1,40 @@
-# Surge-Files
+# proxy-resources
 
-Public resources for Surge profiles.
+Public routing rules and policy icons for Surge, Mihomo, OpenClash and Stash.
 
-## Contents
-
-- [Icons](Icons/) contains PNG policy-group icons.
-- [Rule Sets](Rule%20Sets/) contains Surge rule sets grouped by service.
-
-Each `.list` file contains rules without an outbound policy. Choose the policy in the profile that references the file. Some lists include process names, user agents or IP ranges, so use `RULE-SET` for these files.
+| Directory | Contents |
+| --- | --- |
+| [icons](icons/) | PNG icons for policies and groups |
+| [rules/shared](rules/shared/) | Domain rules shared across clients |
+| [rules/surge](rules/surge/) | Surge rule sets |
+| [rules/classical](rules/classical/) | Classical rule providers in plain text for Mihomo, OpenClash and Stash |
 
 ## Usage
 
-Use the raw file URL in a Surge profile. Encode spaces as `%20` and preserve filename case.
+Choose the outbound policy in the consuming profile. A Surge profile can reference a rule set directly.
 
-```ini
+~~~ini
 [Rule]
-RULE-SET,https://raw.githubusercontent.com/waychane/Surge-Files/main/Rule%20Sets/GitHub/GitHub.list,Proxy
-```
+RULE-SET,https://raw.githubusercontent.com/waychane/proxy-resources/main/rules/surge/github.list,Proxy
+~~~
 
-The example assumes a policy or policy group named `Proxy`. Select a policy appropriate to your own profile. See the [Surge rule set reference](https://manual.nssurge.com/rules/ruleset.html) for supported syntax.
+For a classical provider, use the text format and a local cache path.
+
+~~~yaml
+rule-providers:
+  comics:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/waychane/proxy-resources/main/rules/shared/comics.list
+    path: ./ruleset/comics.list
+    interval: 86400
+~~~
 
 ## Maintenance
 
-- Keep credentials, subscription URLs, device addresses and private profiles out of this repository.
-- Keep policy names in the consuming profile. Preserve rule order and review broad keyword or shared CDN matches before changing them.
-- Rule headers record the list purpose, last maintenance date and rule count. Comments are ignored by Surge.
-- Publish a new path before changing existing references. Keep old paths until consumers have migrated.
+- Keep filenames lowercase and separate words with hyphens. Preserve native file extensions.
+- Keep rule order and matching options intact. Check keyword and shared CDN coverage before removing entries.
+- Publish and verify new paths before migrating consumers.
+- Reserve `scripts/` for public scripts and `clients/<client>/` for client-specific resources.
+- Keep private profiles, credentials, subscription links and device addresses out of this repository.
